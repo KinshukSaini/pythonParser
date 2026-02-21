@@ -1,0 +1,7 @@
+docling
+fastapi
+uvicorn
+python-multipart
+gradio_client
+markdown
+pymupdf4llm
